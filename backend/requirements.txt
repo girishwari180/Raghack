@@ -1,0 +1,12 @@
+# Pinned to a stable Python 3.12 Windows wheel with the SymInt API required by transformers.
+torch==2.6.0
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pymupdf>=1.24
+pdfplumber>=0.11
+sentence-transformers==3.4.1
+transformers<5
+faiss-cpu>=1.8
+google-genai>=1.0
+python-dotenv>=1.0
+pydantic>=2.8

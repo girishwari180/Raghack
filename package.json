@@ -1,0 +1,9 @@
+{
+  "name": "rulewise-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "vite --host 0.0.0.0", "build": "vite build", "preview": "vite preview"},
+  "dependencies": {"@vitejs/plugin-react": "latest", "vite": "latest", "typescript": "latest", "react": "latest", "react-dom": "latest", "framer-motion": "latest", "lucide-react": "latest", "react-markdown": "latest", "react-pdf": "latest"},
+  "devDependencies": {"tailwindcss": "latest", "@tailwindcss/vite": "latest"}
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+backend/.venv/
+backend/.env
+backend/data/index/
+backend/data/*.sqlite3
+work/
+
+__pycache__/
