@@ -24,7 +24,8 @@ INDEX_DIR = Path(os.getenv("RULEWISE_INDEX", ROOT / "data" / "index"))
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 UNAVAILABLE = "I couldn't find this information in the available KLH academic regulations document. Please contact the appropriate university academic office for clarification."
 app = FastAPI(title="RuleWise AI", version="1.0.0")
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"], allow_methods=["*"], allow_headers=["*"])
+allowed_origins = [x.strip() for x in os.getenv("RULEWISE_ALLOWED_ORIGINS", "http://localhost:5173,http://localhost:5174,http://127.0.0.1:5173").split(",") if x.strip()]
+app.add_middleware(CORSMiddleware, allow_origins=allowed_origins, allow_methods=["*"], allow_headers=["*"])
 _model = None
 _index = None
 _chunks: list[dict] = []
